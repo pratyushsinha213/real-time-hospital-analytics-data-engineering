@@ -1,4 +1,4 @@
-# Real-Time Patient Flow Analytics on Azure
+# Hospital Analytics & Patient Insights Platform on Azure
 
 ![Azure](https://img.shields.io/badge/Azure-Cloud-blue?logo=microsoft-azure&style=flat-square)
 ![PySpark](https://img.shields.io/badge/PySpark-Big%20Data-orange?logo=apache-spark&style=flat-square)
@@ -13,7 +13,7 @@
 
 ## 📑 Table of Contents
 - [📌 Project Overview](#-project-overview)
-- [🎯 Objectives](#-objectives)
+  - [🎯 Objectives](#-objecti   qves)
 - [📂 Project Structure](#-project-structure)
 - [🛠️ Tools & Technologies](#️-tools--technologies)
 - [📐 Data Architecture](#-data-architecture)
