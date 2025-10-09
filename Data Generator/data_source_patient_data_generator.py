@@ -9,7 +9,7 @@ import certifi
 from kafka import KafkaProducer
 
 # Load the env variables in the file
-dotenv.load_dotenv('.env')
+dotenv.load_dotenv('../.env')
 
 event_hub_namespace = os.getenv('EVENT_HUB_NAMESPACE')
 event_hub_name = os.getenv('EVENT_HUB_NAME')

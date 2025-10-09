@@ -139,3 +139,45 @@ The **Gold layer** data in Synapse follows a **star schema** for optimized analy
 ### **6. Version Control**
 - Version control with **Git**:
   - [Commands reference](git_commands/git_bash)
+
+---
+
+## 📊 Data Analytics
+
+Once the **data pipeline** was established and a **Star Schema** implemented in Synapse SQL Pool, the next step was to build an **interactive dashboard in Power BI**.  
+
+### **🔗 Synapse → Power BI Connection**
+- Connected **Azure Synapse SQL Pool** to Power BI using a direct SQL connection.  
+- Imported **FactPatientFlow** and **Dimension tables**.  
+- Established relationships for **Star Schema-based reporting**.  
+
+### **📈 Dashboard Features**
+The **Healthcare Patient Flow Dashboard** provides insights into:  
+- **Bed Occupancy Rate** by department and gender.  
+- **Patient Flow Trends** (admissions, wait times).  
+- **Department-Level KPIs** (length of stay, Total Patients).  
+- **Interactive Filters & Slicers** for gender.
+
+<img width="1282" height="724" alt="Screenshot 2025-08-30 155951" src="https://github.com/user-attachments/assets/cf1f84dc-c1a5-4f07-84aa-1658abb4db16" />
+
+---
+
+## ✅ Key Outcomes
+- **End-to-End Pipeline:** From **real-time ingestion → transformation → warehouse → analytics**.  
+- **Scalable Architecture:** Easily adaptable for different hospital datasets.  
+- **Business Insights:** Hospital admins can monitor **bed usage, patient flow, and department efficiency** in real time.  
+- **Portfolio Value:** Demonstrates both **Data Engineering** and **Analytics skills** in one project.  
+
+---
+
+## 📜 License
+This project is licensed under the **MIT License**.  
+Feel free to use and adapt for learning or production.
+
+---
+
+**Author**: *Jaya Chandra Kadiveti* 
+
+**LinkedIn**: [username](https://www.linkedin.com/in/jayachandrakadiveti/) 
+
+**Contact**: [datawithjay1@gmail.com](mailto:datawithjay1@gmail.com)
